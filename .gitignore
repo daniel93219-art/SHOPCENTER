@@ -1,0 +1,30 @@
+﻿# Entornos y caché Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Archivos temporales y capturas locales
+backend/uploads/
+uploads/
+*.log
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Datasets, ZIPs y documentos locales pesados
+*.zip
+*.docx
+LECHE MORADA/
+imagenes de latas/
+leche amarilla/
+leche_gloria_light/
+best.pt

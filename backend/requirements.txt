@@ -1,0 +1,8 @@
+﻿fastapi
+uvicorn[standard]
+ultralytics
+python-multipart
+sqlalchemy
+pymysql
+psycopg2-binary
+python-dotenv
